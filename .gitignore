@@ -1,0 +1,7 @@
+# Ignore locally generated site
+.jekyll
+public_html
+_staged_site
+
+# Ignore temp python file
+__pycache__
